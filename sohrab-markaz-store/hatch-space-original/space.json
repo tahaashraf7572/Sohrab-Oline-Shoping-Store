@@ -1,0 +1,8 @@
+{
+  "description": "A Sohrab dropshipping store that imports favourited Markaz products from an export file and sells them with Cash on Delivery in Pakistan.",
+  "entry": "client/dist/index.html",
+  "name": "Sohrab Markaz Store",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "sohrab-markaz-store"
+}
